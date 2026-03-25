@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>🎬 Movie Wishlist</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🎬 Movie Wishlist</h1>
+
+    <input type="text" id="title" placeholder="Tiêu đề phim">
+    <textarea id="description" placeholder="Lý do / Mô tả muốn xem"></textarea>
+
+    <button class="btn-save" onclick="addMovie()">Lưu</button>
+    <button class="btn-clear" onclick="clearAll()">Xóa tất cả</button>
+
+    <div class="movies" id="movieList"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
